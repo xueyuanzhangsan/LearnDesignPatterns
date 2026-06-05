@@ -114,7 +114,7 @@ src/
 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
+git clone https://github.com/xueyuanzhangsan/LearnDesignPatterns.git
 ```
 
 2. Open in IntelliJ IDEA or any Java IDE
